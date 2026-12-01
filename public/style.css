@@ -505,6 +505,7 @@ html[lang="en"] body { font-family: var(--font-en); letter-spacing: 0; line-heig
 .theme-calendar { --accent: #1c56d6; --accent-soft: #e6efff; --accent-deep: #0d2c6e; }
 .theme-brain    { --accent: #1593d4; --accent-soft: #e3f5fd; --accent-deep: #0a3e66; }
 .theme-pdf      { --accent: #4a52d6; --accent-soft: #ecedff; --accent-deep: #1e2370; }
+.theme-mankan   { --accent: #1a7dee; --accent-soft: #e4f0ff; --accent-deep: #0a3476; }
 
 /* ---------- タイムカード：アイコン2つ ---------- */
 .icon-pair { display: flex; gap: 16px; }
@@ -665,3 +666,6 @@ html[lang="en"] body { font-family: var(--font-en); letter-spacing: 0; line-heig
 .doc.faq strong { color: var(--ink); }
 .doc .faq-cta { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line); }
 .doc .faq-cta .store-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+
+/* ご利用にあたって（マンション管理士） */
+.plan.notes { max-width: 860px; }
